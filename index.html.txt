@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REPLAY STREAMING</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="imagens/logo.png" alt="Logo REPLAY STREAMING" class="logo">
+    <h1>REPLAY STREAMING</h1>
+    <p>empresa de tv online</p>
+    <a class="btn-whatsapp" href="https://wa.me/55SEUNUMERO?text=Olá,%20quero%20saber%20mais%20sobre%20os%20planos!" target="_blank">Fale no WhatsApp</a>
+  </header>
+
+  <section class="banner">
+    <img src="imagens/banner.jpg" alt="Banner REPLAY STREAMING">
+  </section>
+
+  <section class="planos">
+    <div class="plano">
+      <h3>Plano Básico</h3>
+      <p>100 canais</p>
+      <p>R$ 35,00/mês</p>
+      <a class="btn-whatsapp" href="https://wa.me/55SEUNUMERO?text=Quero%20assinar%20o%20Plano%20Básico!" target="_blank">Assinar</a>
+    </div>
+    <div class="plano">
+      <h3>Plano Premium</h3>
+      <p>150 canais + filmes</p>
+      <p>R$ 40,00/mês</p>
+      <a class="btn-whatsapp" href="https://wa.me/55SEUNUMERO?text=Quero%20assinar%20o%20Plano%20Premium!" target="_blank">Assinar</a>
+    </div>
+  </section>
+
+  <section class="sobre">
+    <h2>Sobre a REPLAY STREAMING</h2>
+    <p>A REPLAY STREAMING é uma empresa especializada em TV online, oferecendo uma experiência completa de entretenimento com qualidade, variedade e praticidade. Com mais de 200 mil conteúdos disponíveis, entre canais, filmes, séries e esportes, você assiste onde e quando quiser — tudo em alta definição, com opções legendadas e dubladas. Nosso compromisso é entregar um serviço ágil, com suporte eficiente, acesso fácil em qualquer dispositivo e planos acessíveis para todos os perfis.</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 REPLAY STREAMING - Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
